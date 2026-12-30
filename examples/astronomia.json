@@ -1,0 +1,11 @@
+[
+  {"id": "sol", "answer": "Sol", "clue": "A estrela mais próxima da Terra."},
+  {"id": "lua", "answer": "Lua", "clue": "Satélite natural da Terra."},
+  {"id": "marte", "answer": "Marte", "clue": "Planeta conhecido pela cor avermelhada."},
+  {"id": "saturno", "answer": "Saturno", "clue": "Sexto planeta a partir do Sol, famoso pelos anéis."},
+  {"id": "orbita", "answer": "Órbita", "clue": "Trajetória de um astro ao redor de outro."},
+  {"id": "eclipse", "answer": "Eclipse", "clue": "Ocultação parcial ou total de um astro por outro."},
+  {"id": "cometa", "answer": "Cometa", "clue": "Corpo gelado que pode formar uma cauda perto do Sol."},
+  {"id": "venus", "answer": "Vênus", "clue": "Planeta conhecido como Estrela-d’Alva."},
+  {"id": "espaco", "answer": "Espaço", "clue": "Região além da atmosfera terrestre, também chamada de sideral."}
+]

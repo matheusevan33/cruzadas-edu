@@ -1,0 +1,14 @@
+{
+  "name": "cruzadas-edu",
+  "version": "0.1.0",
+  "description": "Gerador de grades de palavras cruzadas para atividades educativas em português.",
+  "type": "module",
+  "exports": "./src/index.mjs",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "example": "node examples/build.mjs"
+  },
+  "keywords": ["crosswords", "palavras-cruzadas", "education", "portuguese", "printable"]
+}
